@@ -1,0 +1,1 @@
+Latest version is v1.2!
