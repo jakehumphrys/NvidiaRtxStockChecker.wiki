@@ -14,3 +14,6 @@ It also tracks a time-stamped history so you can see changes in stock. (Every 30
 
 # Alright, Give it to me!
 https://github.com/nsomnic/3080-Release-Tool/releases/tag/1.1
+
+# Wanna Buy me a coffee or something, I need it right now..
+paypal.me/danton1
